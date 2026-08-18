@@ -1,4 +1,4 @@
-html = r'''<!doctype html>
+<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,7 @@ code{color:#8dffad;background:#0c1710;padding:2px 5px;border-radius:5px}.note{fo
 </head>
 <body>
 <div class="wrap">
-<div class="hero"><div class="brand"><div class="logo">&lt;/&gt;</div><div><h1>HEX Offset Tool</h1><div class="tag">LOCAL • MAKE + LEAK</div></div></div></div>
+<div class="hero"><div class="brand"><div class="logo">&lt;/&gt;</div><div><h1>HEX Offset Tool</h1><div class="tag">Nguyễn Minh Hiếu-LOCAL • MAKE + LEAK</div></div></div></div>
 
 <div class="tabs">
 <button id="makeTab" class="tab active">🟢 MAKE / PATCH</button>
@@ -34,11 +34,7 @@ code{color:#8dffad;background:#0c1710;padding:2px 5px;border-radius:5px}.note{fo
 <label>📁 FILE GỐC</label>
 <input id="makeFile" type="file">
 <label>🧩 OFFSET → HEX</label>
-<textarea id="rules" spellcheck="false" placeholder="0x0000714C => D7339CBEBAD7C93CBD3706B600000000
-0x0000715C => AFEC2B40BD3706B7931A5AB7761CC7
-0x0000716C => 761CC7
-0x00007170 => 761CC7
-0x0000717D => 48"></textarea>
+<textarea id="rules" spellcheck="false" placeholder=""></textarea>
 <button id="makeBtn">⚡ VALIDATE & PREVIEW</button>
 </div>
 <div id="makeResult" class="card hidden">
@@ -123,4 +119,4 @@ $("leakCopy").onclick=async()=>{try{await navigator.clipboard.writeText(leakRepo
 $("leakExport").onclick=()=>{const b=new Blob([leakReport],{type:"text/plain;charset=utf-8"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download="leak_offsets.txt";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 </script>
 </body>
-</html>'''
+</html>
